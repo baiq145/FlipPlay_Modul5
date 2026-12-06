@@ -10,9 +10,18 @@ class Media extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['title', 'type', 'genre', 'description', 'release_year'];
+    protected $fillable = [
+        'title',
+        'type',
+        'genre',
+        'description',
+        'release_year',
+        'file_path',
+    ];
 
-    protected $casts = ['release_year' => 'integer'];
+    protected $casts = [
+        'release_year' => 'integer',
+    ];
 
     public function members(): BelongsToMany
     {

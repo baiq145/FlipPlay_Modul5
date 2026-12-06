@@ -5,6 +5,15 @@
 /storage/pail
 /node_modules/
 /public/build/
-
 /storage/framework/*
 /storage/logs/*
+# Laravel cache dan file sementara
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# File hasil upload lokal
+/storage/app/public/*
+!/storage/app/public/.gitignore
+
+# File sementara
+*.tmp
